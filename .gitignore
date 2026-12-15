@@ -1,0 +1,16 @@
+.env
+credentials.json
+token.json
+agents.json
+chat_logs/
+__pycache__/
+*.pyc
+*.bak
+echo build/>> .gitignore
+echo dist/>> .gitignore
+echo *.spec>> .gitignore
+echo .agents/>> .gitignore
+build/
+dist/
+*.spec
+.agents/
